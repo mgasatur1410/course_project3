@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "ai-edu-expert-backend"
+version = "0.1.0"
+description = "Backend сервиса ИИ-эксперта образовательных программ"
+authors = ["Course project team"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+sqlalchemy = "^2.0.36"
+alembic = "^1.14.0"
+psycopg2-binary = "^2.9.9"
+pydantic = "^2.9.0"
+python-multipart = "^0.0.9"
+httpx = "^0.27.0"
+python-dotenv = "^1.0.1"
+whisper = "^1.1.10"
+torchaudio = "^2.5.0"
+torch = "^2.5.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.7.0"
+mypy = "^1.12.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
